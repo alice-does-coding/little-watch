@@ -1,0 +1,9 @@
+{
+  "name": "little-watch",
+  "version": "0.1.0",
+  "description": "Gives Claude a watch: the local time, and how long it has been, beside each message",
+  "author": {
+    "name": "alice-does-coding"
+  },
+  "license": "MIT"
+}

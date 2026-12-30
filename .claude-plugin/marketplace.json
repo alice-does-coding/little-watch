@@ -1,0 +1,12 @@
+{
+  "name": "little-watch",
+  "owner": {
+    "name": "alice-does-coding"
+  },
+  "plugins": [
+    {
+      "name": "little-watch",
+      "source": "./"
+    }
+  ]
+}
